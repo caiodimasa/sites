@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>tudo</title>
+  <style>
+body{
+font-family: arial, sans-serif;
+color : #ffffff;
+ background: #082b59;
+padding : 40px;
+text-align: right;
+}
+button{
+  background: black;
+  color: #80137a;
+  padding: 10px 20px;
+  border : none ;
+  cursor: pointer;
+  border-radius: 0px;
+  border-color: aqua;
+  border:none;
+}
+</style>
+</head>
+<body>
+  <h1>ola eu sou o caio</h1>
+ <p>this is a button, and you have to respost a question
+ </p> 
+ <h2> qual numero estou pensando </h2>
+ <input id = "resposta" type = "number">
+ <button onclick="conferir()">conferir</button>
+
+<p id = "resultado"></p>
+<script> 
+  function conferir() {
+    const valor = document.getElementById("resposta").value;
+    const texto = document.getElementById("resultado")
+            if (valor === "2" || valor === "4" || valor === "8" || valor === "16" || valor === "32"){
+    texto.textContent = "acertou!";
+  }else {
+    texto.textContent = "erou";
+  }
+  }
+</script>
+</body>
+</html>
